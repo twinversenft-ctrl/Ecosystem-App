@@ -108,34 +108,61 @@
  <article class="card"><div class="card-body"><span class="tag">Game rewards concept</span><h3>TGP</h3><p>Twinverse Game Points — planned activity and game rewards module.</p></div></article>
  </div></section>
 </main>
-<footer class="footer"><div class="wrap footer-inner"><div><b style="color:var(--gold)">TWINVERSE GOSHEN</b><br>One Ecosystem. Multiple Opportunities.</div><div>© <span id="year"></span> Twinverse Goshen Ecosystem. Concept interface.</div><div>Privacy · Terms · Contact</div></div><div style="
+<footer class="footer">
+<style>
+@keyframes neonShine {
+  0%,100% {
+    box-shadow: 0 0 5px #39ff75,
+    0 0 12px #39ff75,
+    0 0 25px #00ff66,
+    0 0 40px #00ff66,
+    inset 0 0 8px #ffffff80;
+  }
+  50% {
+    box-shadow: 0 0 10px #aaffbb,
+    0 0 22px #39ff75,
+    0 0 40px #00ff66,
+    0 0 65px #00ff66,
+    inset 0 0 14px #ffffffaa;
+  }
+}
+.neon-footer-btn {
+  display:inline-block;
+  max-width:100%;
+  padding:16px 24px;
+  border-radius:14px;
+  background:linear-gradient(145deg,#a5ffba,#39e875,#12b957);
+  border:2px solid #9dffb2;
+  color:#062512;
+  font-size:16px;
+  font-weight:800;
+  line-height:1.45;
   text-align:center;
-  padding:22px 15px;
-  margin-top:20px;
-  border-top:1px solid rgba(231,189,105,0.3);
-">
-  <a href="https://twingo.fun"
-     target="_blank"
-     rel="noopener noreferrer"
-     style="
-       display:inline-block;
-       color:#e7bd69;
-       font-size:16px;
-       font-weight:700;
-       text-decoration:none;
-       letter-spacing:0.5px;
-     ">
-    ✧ Know More About Twinverse Goshen Ecosystem & Connect ↗
-  </a>
+  text-decoration:none;
+  animation:neonShine 1.8s ease-in-out infinite;
+  transition:transform .3s ease;
+}
+.neon-footer-btn:hover {
+  transform:translateY(-3px) scale(1.02);
+}
+</style>
 
-  <div style="
-    color:#9fb0c4;
-    font-size:11px;
-    margin-top:8px;
-  ">
-    Discover • Explore • Connect • Grow
-  </div>
-</div></footer>
+<div style="text-align:center;padding:28px 15px;
+border-top:1px solid rgba(57,232,117,.25);">
+
+<a class="neon-footer-btn"
+href="https://twingo.fun"
+target="_blank"
+rel="noopener noreferrer">
+✧ Know More About Twinverse Goshen Ecosystem & Connect ↗
+</a>
+
+<div style="color:#9fb0c4;font-size:11px;margin-top:16px;">
+Discover • Explore • Connect • Grow
+</div>
+
+</div>
+</footer>
 <nav class="mobilebar"><button onclick="location.href='#home'"><b>⌂</b>Home</button><button onclick="location.href='#marketplace'"><b>▦</b>Market</button><button onclick="location.href='#education'"><b>▤</b>Learn</button><button onclick="location.href='#projects'"><b>◇</b>Projects</button><button onclick="location.href='#membership'"><b>＋</b>Join</button></nav>
 <div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal-box"><div style="display:flex;justify-content:space-between;align-items:center"><span class="eyebrow">Twinverse Goshen</span><button class="btn mini" onclick="closeModal()">✕</button></div><div id="modalContent"></div></div></div><div class="toast" id="toast"></div>
 <script>
