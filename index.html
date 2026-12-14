@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#071426">
+<title>Twinverse Goshen Ecosystem</title>
+<style>
+:root{--bg:#071426;--panel:#0d2038;--panel2:#102844;--gold:#e7bd69;--blue:#4cc9f0;--text:#f4f7fb;--muted:#9fb0c4;--line:rgba(255,255,255,.11);--green:#67d6a2}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 80% 0%,#15365a 0,transparent 35%),var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}.wrap{max-width:1180px;margin:auto;padding:0 20px}.topbar{position:sticky;top:0;z-index:20;background:rgba(5,16,30,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;letter-spacing:.08em}.brandmark{width:40px;height:40px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:21px;box-shadow:0 0 22px #e7bd6930}.brand small{display:block;font-size:9px;color:var(--muted);letter-spacing:.22em;margin-top:3px}.navlinks{display:flex;gap:20px;align-items:center}.navlinks a{color:#c9d5e4;text-decoration:none;font-size:13px}.navlinks a:hover{color:var(--gold)}.nav-actions{display:flex;gap:9px}.btn{border:1px solid var(--line);border-radius:12px;padding:11px 16px;background:#132943;color:var(--text);font-weight:650}.btn.gold{background:linear-gradient(135deg,#f0d28f,#c9953d);color:#101a28;border:0}.btn.ghost{background:transparent}.menu{display:none;background:transparent;border:0;color:white;font-size:25px}.hero{padding:68px 0 48px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:28px;min-height:500px}.eyebrow{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:11px;font-weight:800}.hero h1{font-size:clamp(38px,6vw,68px);line-height:1.02;margin:17px 0 18px;letter-spacing:-.045em}.hero h1 span{color:var(--gold)}.lead{color:#b5c4d6;line-height:1.75;max-width:590px;font-size:16px}.hero-buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:27px}.hero-art{min-height:360px;position:relative;display:grid;place-items:center;overflow:hidden}.globe{width:min(290px,72vw);aspect-ratio:1;border-radius:50%;position:relative;background:radial-gradient(circle at 34% 28%,#a6f3ff 0,#3289bb 12%,#123c68 40%,#07182e 72%);box-shadow:inset -25px -20px 55px #020916,0 0 70px #31b9ed33,0 0 120px #e7bd6918;animation:float 6s ease-in-out infinite}.globe:before,.globe:after{content:"";position:absolute;inset:14% -17%;border:1px solid #e7bd69aa;border-radius:50%;transform:rotate(-24deg)}.globe:after{inset:25% -20%;transform:rotate(48deg);border-color:#4cc9f088}.orbit{position:absolute;width:360px;height:140px;border:1px solid #e7bd6988;border-radius:50%;transform:rotate(-24deg);animation:spin 18s linear infinite}.orbit.two{width:390px;height:180px;border-color:#4cc9f077;transform:rotate(58deg);animation-direction:reverse;animation-duration:24s}.orbit i{position:absolute;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 18px var(--gold);top:50%;left:4%}.orbit.two i{background:var(--blue);box-shadow:0 0 18px var(--blue);left:82%;top:6%}.hero-label{position:absolute;bottom:8px;color:#91a8c1;font-size:10px;letter-spacing:.25em}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:12px auto 55px}.stat{background:linear-gradient(145deg,#102944,#0b1c31);border:1px solid var(--line);border-radius:16px;padding:18px}.stat strong{display:block;color:var(--gold);font-size:23px}.stat span{color:var(--muted);font-size:12px}.section{padding:35px 0 50px}.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.section h2{font-size:29px;margin:8px 0}.section-head p{color:var(--muted);margin:0;font-size:13px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(17,43,69,.96),rgba(9,27,47,.96));border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:.25s}.card:hover{transform:translateY(-4px);border-color:#e7bd6977}.card-visual{height:150px;display:grid;place-items:center;font-size:48px;background:radial-gradient(circle at 50% 40%,#2c5a7c,#102944 65%,#0b1c31)}.card-body{padding:18px}.tag{font-size:10px;color:var(--gold);text-transform:uppercase;letter-spacing:.14em;font-weight:800}.card h3{margin:8px 0;font-size:17px}.card p{color:var(--muted);font-size:13px;line-height:1.6;min-height:40px}.card-foot{display:flex;justify-content:space-between;align-items:center;margin-top:15px}.price{font-weight:800;color:var(--gold)}.mini{padding:8px 11px;border-radius:9px;font-size:12px}.banner{padding:28px;border-radius:22px;background:linear-gradient(110deg,#183d5c,#10243d 65%,#4a3821);border:1px solid #e7bd6944;display:flex;align-items:center;justify-content:space-between;gap:20px}.banner h2{margin:7px 0}.banner p{color:#c3d0df;margin:0;font-size:13px}.footer{border-top:1px solid var(--line);padding:28px 0 90px;color:var(--muted);font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.mobilebar{display:none}.modal{position:fixed;inset:0;background:#020812cc;z-index:50;display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modal-box{width:min(480px,100%);background:#10243b;border:1px solid #e7bd6955;border-radius:20px;padding:23px;box-shadow:0 25px 90px #0009}.modal-box h3{margin-top:0}.field{width:100%;padding:12px 13px;border-radius:10px;border:1px solid var(--line);background:#07182b;color:white;margin:7px 0 13px}.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);background:#e7bd69;color:#101a28;padding:12px 18px;border-radius:12px;font-size:13px;font-weight:750;display:none;z-index:80}.toast.show{display:block}@keyframes spin{to{transform:rotate(336deg)}}@keyframes float{50%{transform:translateY(-12px)}}@media(max-width:800px){.navlinks{display:none}.menu{display:block}.hero{grid-template-columns:1fr;padding-top:48px;text-align:center}.lead{margin:auto}.hero-buttons{justify-content:center}.hero-art{min-height:310px}.stats{grid-template-columns:repeat(2,1fr)}.grid{grid-template-columns:repeat(2,1fr)}.banner{align-items:flex-start;flex-direction:column}.mobilebar{display:flex;position:fixed;bottom:0;left:0;right:0;z-index:25;background:#071426ed;border-top:1px solid var(--line);justify-content:space-around;padding:10px 5px calc(10px + env(safe-area-inset-bottom));backdrop-filter:blur(15px)}.mobilebar button{background:none;border:0;color:#b9c9da;font-size:10px;display:grid;gap:4px;justify-items:center}.mobilebar b{font-size:19px;font-weight:400}.footer{padding-bottom:105px}}@media(max-width:480px){.wrap{padding:0 15px}.brand{font-size:13px}.brandmark{width:35px;height:35px}.nav{height:63px}.nav-actions .ghost{display:none}.hero h1{font-size:43px}.grid{grid-template-columns:1fr}.card-visual{height:135px}.stats{gap:8px}.stat{padding:14px}.stat strong{font-size:20px}.section h2{font-size:25px}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="wrap nav">
+  <div class="brand"><div class="brandmark">✧</div><div>TWINVERSE GOSHEN<small>GLOBAL ECOSYSTEM</small></div></div>
+  <nav class="navlinks"><a href="#home">Home</a><a href="#marketplace">Marketplace</a><a href="#nfts">NFTs & Collections</a><a href="#education">Education</a><a href="#projects">Projects</a><a href="#community">Community</a></nav>
+  <div class="nav-actions"><button class="btn ghost" onclick="openModal('login')">Sign in</button><a class="btn gold" href="#membership" style="text-decoration:none">Join ecosystem</a></div>
+  <button class="menu" onclick="toast('Use the quick navigation below to explore the app.')">☰</button>
+</div></header>
+<main id="home" class="wrap">
+<section class="hero">
+ <div><div class="eyebrow">A connected world of possibilities</div><h1>One ecosystem.<br><span>Multiple opportunities.</span></h1><p class="lead">Explore digital creativity, blockchain education, innovative projects, business services and a growing community — all in one connected destination.</p><div class="hero-buttons"><a class="btn gold" href="#marketplace" style="text-decoration:none">Explore marketplace ↗</a><a class="btn" href="#membership" style="text-decoration:none">Become a member</a></div></div>
+ <div class="hero-art"><div class="globe"></div><div class="orbit"><i></i></div><div class="orbit two"><i></i></div><div class="hero-label">CONNECT • CREATE • GROW</div></div>
+</section>
+<section class="stats">
+ <div class="stat"><strong>01</strong><span>Connected ecosystem</span></div><div class="stat"><strong>Web3</strong><span>Learning & innovation</span></div><div class="stat"><strong>∞</strong><span>Creative possibilities</span></div><div class="stat"><strong>Global</strong><span>Community vision</span></div>
+</section>
+<section id="marketplace" class="section">
+ <div class="section-head"><div><div class="eyebrow">Discover & explore</div><h2>Ecosystem Marketplace</h2><p>Explore creative products, resources and digital experiences.</p></div><button class="btn mini" onclick="toast('Marketplace catalogue selected')">View all ↗</button></div>
+ <div class="grid">
+  <article class="card"><div class="card-visual">🎨</div><div class="card-body"><span class="tag">Creative studio</span><h3>Digital Art & Designs</h3><p>Artwork, illustrations, graphic designs and downloadable creative files.</p><div class="card-foot"><span class="price">Explore</span><button class="btn mini" onclick="toast('Digital Art category opened')">Browse</button></div></div></article>
+  <article class="card" id="nfts"><div class="card-visual">◇</div><div class="card-body"><span class="tag">Digital assets</span><h3>NFTs & Collections</h3><p>Discover digital collections and creator showcases. Blockchain verification can be connected later.</p><div class="card-foot"><span class="price">Explore</span><button class="btn mini" onclick="toast('NFT collections selected')">Discover</button></div></div></article>
+  <article class="card"><div class="card-visual">📚</div><div class="card-body"><span class="tag">Knowledge</span><h3>Guides & Resources</h3><p>Downloadable guides, learning materials, templates and research resources.</p><div class="card-foot"><span class="price">Explore</span><button class="btn mini" onclick="toast('Resources selected')">Explore</button></div></div></article>
+ </div>
+</section>
+<section id="education" class="section">
+ <div class="section-head"><div><div class="eyebrow">Learn • understand • build</div><h2>Education & Research</h2><p>Build knowledge for the next generation of digital innovation.</p></div></div>
+ <div class="grid">
+  <article class="card"><div class="card-visual">⛓</div><div class="card-body"><span class="tag">Web3 learning</span><h3>Blockchain Fundamentals</h3><p>Understand blocks, wallets, networks, tokens and decentralised applications.</p><div class="card-foot"><span class="price">Learning hub</span><button class="btn mini" onclick="toast('Blockchain learning hub selected')">Open</button></div></div></article>
+  <article class="card"><div class="card-visual">🧩</div><div class="card-body"><span class="tag">Digital economy</span><h3>NFT & Digital Assets</h3><p>Explore digital ownership concepts, metadata, marketplaces and responsible use.</p><div class="card-foot"><span class="price">Learning hub</span><button class="btn mini" onclick="toast('NFT education selected')">Open</button></div></div></article>
+  <article class="card"><div class="card-visual">🔬</div><div class="card-body"><span class="tag">Innovation</span><h3>Research & Discovery</h3><p>A space for ideas, research themes, innovation notes and knowledge sharing.</p><div class="card-foot"><span class="price">Research hub</span><button class="btn mini" onclick="toast('Research hub selected')">Open</button></div></div></article>
+ </div>
+</section>
+<section id="projects" class="section">
+ <div class="section-head"><div><div class="eyebrow">Ideas into action</div><h2>Featured Ecosystem Areas</h2><p>Explore initiatives across creativity, sustainability and technology.</p></div></div>
+ <div class="grid">
+  <article class="card"><div class="card-visual">🌱</div><div class="card-body"><span class="tag">Sustainability</span><h3>EcoConnect</h3><p>Environmental awareness, sustainable communities and green innovation.</p><div class="card-foot"><span class="price">Project</span><button class="btn mini" onclick="toast('EcoConnect project selected')">Learn more</button></div></div></article>
+  <article class="card"><div class="card-visual">🌐</div><div class="card-body"><span class="tag">Virtual worlds</span><h3>Twinverse World</h3><p>Explore virtual spaces, creative experiences and future ecosystem concepts.</p><div class="card-foot"><span class="price">Project</span><button class="btn mini" onclick="toast('Twinverse World selected')">Explore</button></div></div></article>
+  <article class="card"><div class="card-visual">💡</div><div class="card-body"><span class="tag">Enterprise</span><h3>Business Services</h3><p>Discover consultancy, professional services and collaborative opportunities.</p><div class="card-foot"><span class="price">Directory</span><button class="btn mini" onclick="toast('Business services selected')">Browse</button></div></div></article>
+ </div>
+</section>
+<section id="community" class="section"><div class="banner"><div><div class="eyebrow">Your place in the ecosystem</div><h2>Connect with the Twinverse community.</h2><p>Join the journey of learning, creativity and collaborative innovation.</p></div><a class="btn gold" href="#membership" style="text-decoration:none">Join Twinverse ↗</a></div></section>
+
+
+<section class="section" id="membership">
+ <div class="section-head"><div><div class="eyebrow">Choose your membership</div><h2>Join Twinverse Goshen</h2><p>One membership connects you to services, learning and creative opportunities across the ecosystem.</p></div></div>
+ <div class="grid membership-grid">
+  <article class="card"><div class="card-body">
+   <span class="tag">01 · Essential membership</span><h3>Basic</h3>
+   <div class="price" style="font-size:30px">₹2,500</div>
+   <p>Your Twinverse identity and media presence.</p>
+   <ul style="color:#c4d1df;font-size:13px;line-height:2;padding-left:19px">
+    <li>Twinverse Goshen Ecosystem ID</li>
+    <li>Media Card from Pehli Kiran Digital News</li>
+    <li>Access to selected blockchain and NFT learning resources</li>
+    <li>Free Twinverse Goshen World Book</li>
+   </ul>
+   <button class="btn gold" style="width:100%" onclick="selectPlan('Basic','2500')">Choose Basic</button>
+  </div></article>
+  <article class="card" style="border-color:#4cc9f088"><div class="card-body">
+   <span class="tag">02 · Professional membership</span><h3>Pro</h3>
+   <div class="price" style="font-size:30px">₹5,000</div>
+   <p>Build your digital presence and explore creative assets.</p>
+   <ul style="color:#c4d1df;font-size:13px;line-height:2;padding-left:19px">
+    <li>Everything included in Basic</li>
+    <li>Free website</li>
+    <li>Free digital portfolio</li>
+    <li>One NFT purchase discount offer*</li>
+    <li>Free Twinverse Goshen World Book</li>
+   </ul>
+   <button class="btn gold" style="width:100%" onclick="selectPlan('Pro','5000')">Choose Pro</button>
+  </div></article>
+  <article class="card" style="border-color:#e7bd6999"><div class="card-body">
+   <span class="tag">03 · Complete membership</span><h3>Premium</h3>
+   <div class="price" style="font-size:30px">₹10,000</div>
+   <p>More ways to participate and save across the ecosystem.</p>
+   <ul style="color:#c4d1df;font-size:13px;line-height:2;padding-left:19px">
+    <li>Everything included in Pro</li>
+    <li>One complimentary entry-level Twinverse NFT offer*</li>
+    <li>Free Twinverse Goshen World Book</li>
+    <li>Twinverse Special Offers discount coupons
+      <ul style="margin-top:6px;padding-left:20px;line-height:1.9">
+        <li>Electricity bill payments</li>
+        <li>Mobile recharges</li>
+        <li>Other eligible bill payments</li>
+      </ul>
+    </li>
+   </ul>
+   <button class="btn gold" style="width:100%" onclick="selectPlan('Premium','10000')">Choose Premium</button>
+  </div></article>
+ </div>
+ <p style="color:var(--muted);font-size:11px;line-height:1.6;margin-top:15px">*NFT offers are subject to collection availability, eligibility and applicable terms. Bill-payment coupons depend on participating providers, discount value, availability and redemption terms. Confirm these details before accepting membership payments.</p>
+</section>
+
+<section class="section" id="tokens"><div class="section-head"><div><div class="eyebrow">Ecosystem concepts</div><h2>Digital Ecosystem Modules</h2><p>Informational showcase only — no live balances or transactions.</p></div></div><div class="grid">
+ <article class="card"><div class="card-body"><span class="tag">Education utility concept</span><h3>TBET</h3><p>Twinverse Blockchain Eduplay Token — educational ecosystem concept.</p></div></article>
+ <article class="card"><div class="card-body"><span class="tag">Coupon concept</span><h3>TGC</h3><p>Twinverse Goshen Coupons — planned ecosystem coupon module.</p></div></article>
+ <article class="card"><div class="card-body"><span class="tag">Game rewards concept</span><h3>TGP</h3><p>Twinverse Game Points — planned activity and game rewards module.</p></div></article>
+ </div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><div><b style="color:var(--gold)">TWINVERSE GOSHEN</b><br>One Ecosystem. Multiple Opportunities.</div><div>© <span id="year"></span> Twinverse Goshen Ecosystem. Concept interface.</div><div>Privacy · Terms · Contact</div></div></footer>
+<nav class="mobilebar"><button onclick="location.href='#home'"><b>⌂</b>Home</button><button onclick="location.href='#marketplace'"><b>▦</b>Market</button><button onclick="location.href='#education'"><b>▤</b>Learn</button><button onclick="location.href='#projects'"><b>◇</b>Projects</button><button onclick="location.href='#membership'"><b>＋</b>Join</button></nav>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal-box"><div style="display:flex;justify-content:space-between;align-items:center"><span class="eyebrow">Twinverse Goshen</span><button class="btn mini" onclick="closeModal()">✕</button></div><div id="modalContent"></div></div></div><div class="toast" id="toast"></div>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+function openModal(type){let c=document.getElementById('modalContent');if(type==='join'){c.innerHTML='<h3>Join the Ecosystem</h3><p style="color:#aebed0;font-size:13px">Membership registration preview. Connect a secure authentication backend before collecting real member data.</p><label>Full name</label><input class="field" placeholder="Your name"><label>Email address</label><input class="field" type="email" placeholder="you@example.com"><button class="btn gold" style="width:100%" onclick="toast(\\'Demo only — connect member registration backend\\');closeModal()">Continue</button>'}else{c.innerHTML='<h3>Member Sign In</h3><p style="color:#aebed0;font-size:13px">Sign-in interface preview. Authentication is not connected in this HTML demo.</p><label>Email address</label><input class="field" type="email" placeholder="you@example.com"><label>Password</label><input class="field" type="password" placeholder="Password"><button class="btn gold" style="width:100%" onclick="toast(\\'Authentication backend not connected yet\\');closeModal()">Sign in</button>'}document.getElementById('modal').classList.add('show')}
+function closeModal(){document.getElementById('modal').classList.remove('show')}
+
+function selectPlan(plan, amount){
+ const c=document.getElementById('modalContent');
+ c.innerHTML='<h3>Apply for '+plan+' Membership</h3><p style="color:#aebed0;font-size:13px">Selected package: <b style="color:#e7bd69">'+plan+' — ₹'+Number(amount).toLocaleString('en-IN')+'</b></p><label>Full name</label><input class="field" id="memberName" placeholder="Your full name"><label>Email address</label><input class="field" id="memberEmail" type="email" placeholder="you@example.com"><label>Mobile number</label><input class="field" id="memberPhone" type="tel" placeholder="Your mobile number"><button class="btn gold" style="width:100%" onclick="submitMembership(\''+plan+'\',\''+amount+'\')">Submit membership enquiry</button><p style="color:#91a8c1;font-size:11px">Demo enquiry only. A secure backend and payment integration are required for live applications.</p>';
+ document.getElementById('modal').classList.add('show');
+}
+function submitMembership(plan,amount){
+ const name=document.getElementById('memberName').value.trim();
+ const email=document.getElementById('memberEmail').value.trim();
+ const phone=document.getElementById('memberPhone').value.trim();
+ if(!name||!email||!phone){toast('Please complete all fields');return}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){toast('Please enter a valid email address');return}
+ const subject=encodeURIComponent('Twinverse Goshen '+plan+' Membership Enquiry');
+ const body=encodeURIComponent('Membership: '+plan+'\nAmount: INR '+amount+'\nName: '+name+'\nEmail: '+email+'\nMobile: '+phone+'\n\nPlease contact me regarding membership enrolment.');
+ toast('Opening your email app to send the enquiry');
+ window.location.href='mailto:?subject='+subject+'&body='+body;
+ closeModal();
+}
+
+let toastTimer;function toast(msg){let t=document.getElementById('toast');t.textContent=msg;t.classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>t.classList.remove('show'),2600)}
+</script>
+</body></html>
